@@ -1,0 +1,46 @@
+/* Developed by Anuz Yadav, https://www.instagram.com/anuzz_yadu */
+@font-face { font-family: Head; font-weight: 700; src: url(fonts/pragati-narrow-latin-700-normal.woff2); }
+@font-face { font-family: Head; font-weight: 700; src: url(fonts/pragati-narrow-devanagari-700-normal.woff2); unicode-range: U+0900-097F, U+200C-200D; }
+@font-face { font-family: Body; font-weight: 400; src: url(fonts/mukta-latin-400-normal.woff2); }
+@font-face { font-family: Body; font-weight: 600; src: url(fonts/mukta-latin-600-normal.woff2); }
+@font-face { font-family: Code; font-weight: 400; src: url(fonts/ibm-plex-mono-latin-400-normal.woff2); }
+:root { --hw: 700; --bg: #f4f1ea; --ink: #222; --panel: #fff; --accent: #b42318; --line: #cfc9bb; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 400 1.0625rem/1.5 Body, sans-serif; }
+header, main, footer { max-width: var(--wide, 1080px); margin: auto; padding: 0 24px; }
+header { padding-top: 28px; padding-bottom: 20px; }
+h1, h2, h3 { font-family: Head, serif; font-weight: var(--hw); line-height: 1.1; margin: 0; }
+h1 { font-size: clamp(2.8rem, 8vw, 4.6rem); }
+h1 span { font-size: .6em; color: var(--accent); }
+h2 { font-size: 1.6rem; margin: 0 0 10px; }
+header p { font-size: 1.2rem; max-width: 36em; margin: 10px 0 0; }
+p { margin: 8px 0; } a { color: inherit; } .small { font-size: .95rem; }
+section { margin: 0 0 32px; min-width: 0; }
+label { display: block; font-weight: 600; }
+button, input, select, textarea { font: inherit; color: inherit; border-radius: 0; }
+input:not([type=checkbox], [type=radio], [type=range], [type=color]), select, textarea { width: 100%; min-height: 44px; padding: 8px 12px; background: var(--panel); color: var(--panel-ink, var(--ink)); border: 1px solid var(--line); }
+textarea { font: 400 .95rem/1.5 Code, monospace; resize: vertical; display: block; }
+input[type=range] { width: 100%; accent-color: var(--accent); }
+input[type=checkbox] { width: 20px; height: 20px; accent-color: var(--accent); vertical-align: -4px; }
+button { min-height: 44px; padding: 6px 18px; font-weight: 600; cursor: pointer; border: 0; background: var(--accent); color: var(--on, #fff); }
+button.plain { background: none; color: inherit; box-shadow: inset 0 0 0 1px currentColor; }
+button:disabled { opacity: .5; cursor: default; }
+button[aria-pressed=true] { outline: 3px solid currentColor; outline-offset: -6px; }
+:focus-visible { outline: 3px solid var(--focus, var(--accent)); outline-offset: 2px; }
+code, .code { font-family: Code, monospace; font-size: .95em; overflow-wrap: anywhere; }
+.bar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.two { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 28px; }
+.scroll { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; } th, td { text-align: left; padding: 8px 12px 8px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+.problem { color: var(--bad, #a3121f); font-weight: 600; min-height: 1.5em; }
+canvas, svg { display: block; max-width: 100%; }
+footer { padding-top: 8px; padding-bottom: 28px; font-size: .95rem; }
+@media (max-width: 720px) { header, main, footer { padding-left: 16px; padding-right: 16px; } .two { grid-template-columns: minmax(0, 1fr); } }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
+
+/* Nigrani */
+.pick { background: var(--ink); color: #fff; min-height: 44px; padding: 9px 18px; cursor: pointer; } .pick input { position: absolute; opacity: 0; width: 1px; min-height: 0; height: 1px; padding: 0; } .pick:focus-within { outline: 3px solid var(--accent); outline-offset: 2px; }
+#chart svg { width: 100%; height: 190px; overflow: visible; } #chart text { font: 12px Body; fill: var(--ink); text-anchor: middle; } #chart .ok { fill: #8f8a7c; } #chart .bad { fill: var(--accent); }
+#found { list-style: none; margin: 0; padding: 0; } #found li { border-top: 1px solid var(--line); padding: 14px 0; display: grid; grid-template-columns: 5.5rem minmax(0, 1fr); gap: 0 18px; }
+#found strong { font: 700 2.4rem/1 Head; color: var(--accent); } #found h3 { font-size: 1.35rem; } #found p { margin: 2px 0; } #found .calm { display: block; }
+#who td { font-family: Code, monospace; font-size: .92rem; }

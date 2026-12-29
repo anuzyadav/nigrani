@@ -1,0 +1,10 @@
+{
+  "name": "nigrani",
+  "version": "1.0.0",
+  "description": "Read a web server log and spot trouble",
+  "author": "Anuz Yadav (https://www.instagram.com/anuzz_yadu)",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test test.js"
+  }
+}
